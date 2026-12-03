@@ -1,0 +1,8 @@
+---
+title: Home
+---
+
+<!--- Control how AI agents can access/use the information on this page --->
+<meta name="robots" content="noindex, nofollow">
+
+This is your website home! For more information on creating/maintaining a Quarto website, check out our relevant workshop: <https://lter.github.io/workshop-quarto/>

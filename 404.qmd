@@ -1,0 +1,9 @@
+---
+title: "{{< fa file-circle-question >}} 404: Page Not Found"
+---
+
+<meta name="robots" content="noindex, nofollow">
+
+The page you are looking for wasn't found. **Use the links elsewhere on this page to return home and find the desired content.** 
+
+If you feel that you've reached this page because of an error, please open a GitHub issue on this repository!

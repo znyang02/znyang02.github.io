@@ -1,0 +1,42 @@
+project:
+  type: website
+  execute-dir: project
+  output-dir: docs
+  render:
+    - "*.qmd"
+
+execute: 
+  freeze: auto
+
+website:
+  favicon: content/images/lter.png
+  title: "LTER Quarto Website Template"
+  repo-url: https://github.com/lter/quarto-website-template
+  repo-actions: [issue]
+  navbar:
+    background: primary
+    right: 
+      - icon: github
+        href: https://github.com/lter/quarto-website-template
+  sidebar:
+    collapse-level: 2
+    style: docked
+    contents:
+      - href: index.qmd
+      - section: "Pages"
+        contents: 
+          - text: "Page 1"
+            href: content/page-01.qmd
+  page-footer: 
+    center: "&copy; 2026 LTER"
+    background: secondary
+
+format:
+  html:
+    toc: true
+    link-external-newwindow: true
+    link-external-icon: false
+    theme:
+      light: _extensions/lter/lter_scss-theme/theme_lter-edu-light.scss
+      dark: _extensions/lter/lter_scss-theme/theme_lter-edu-dark.scss
+    mainfont: Open Sans
