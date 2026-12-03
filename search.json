@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Home",
+    "section": "",
+    "text": "This is your website home! For more information on creating/maintaining a Quarto website, check out our relevant workshop: https://lter.github.io/workshop-quarto/",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "content/page-01.html#sub-title",
+    "href": "content/page-01.html#sub-title",
+    "title": "Page Title",
+    "section": "Sub-title",
+    "text": "Sub-title\nContent",
+    "crumbs": [
+      "Pages",
+      "Page 1"
+    ]
+  }
+]
